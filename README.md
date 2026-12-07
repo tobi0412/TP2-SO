@@ -8,6 +8,16 @@
   <a href="https://bitbucket.org/RowDaBoat/x64barebones/">x64BareBones</a>
 </p>
 
+Sistema operativo educativo para x86-64 basado en x64BareBones. Al arrancar, ofrece una shell desde la que se pueden ejecutar programas como Pong y probar la planificación de procesos, los pipes y la administración de memoria.
+
+```mermaid
+flowchart TD
+    Boot["Bootloader Pure64"] --> K["Kernel"]
+    K --> U["Shell y programas de usuario"]
+    U -->|Llamadas al sistema| K
+    K --> S["Planificador, memoria y drivers"]
+```
+
 ## Tabla de contenidos
 
 * [Requisitos](#requisitos)
